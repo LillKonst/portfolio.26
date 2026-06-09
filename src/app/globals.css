@@ -32,6 +32,10 @@ h1, h2, h3 {
   --color-orangeish: #FFCAAF ;
   --color-greenish: #F1FFC4;
   --color-taupe: #DAB894;
+
+  --breakpoint-xxxs: 320px;
+  --breakpoint-xxs: 375px;
+
 }
 
 

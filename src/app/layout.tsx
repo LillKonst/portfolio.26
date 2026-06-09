@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Montserrat } from "next/font/google";
 import "./globals.css";
+import Header from "@/components/Layout/Header/Header";
 
 const playfair = Playfair_Display({
   variable: "--font-playfair",
@@ -27,7 +28,7 @@ export default function RootLayout({
       lang="en"
       className={`${playfair.variable} ${montserrat.variable}`}
     >
-      <body>{children}</body>
+      <body><Header />{children}</body>
     </html>
   );
 }
